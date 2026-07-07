@@ -44,3 +44,12 @@
 - This is a beginner-friendly, single-user version — no login/auth included.
 - Want it upgraded to Laravel, or with user accounts / due dates / categories?
   Just ask and I'll extend it.
+
+
+## Preview
+
+### Light Mode
+![Light Mode](screenshots/home-light.png)
+
+### Dark Mode
+![Dark Mode](screenshots/home-dark.png)
